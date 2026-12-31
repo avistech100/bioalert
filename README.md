@@ -8,8 +8,7 @@ Copy your trained model weights into this folder:
 bioalert-render/models/best.pt
 ```
 
-(This is the file currently at `C:\Users\MALIK\Desktop\runs\classify\train-5\weights\best.pt`
-on your laptop — just copy it into `models/` here.)
+(`ESP32-CAM + PIR → Flask/YOLOv8 API → Telegram & SMS`), the 99.7% top-1 accuracy headline, API endpoints (`/test`, `/login`, `/classify`)
 
 Check the file is under 100 MB (YOLOv8 classify weights almost always are):
 
